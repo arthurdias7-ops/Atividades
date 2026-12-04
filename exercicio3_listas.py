@@ -1,3 +1,4 @@
+
 palavras = []
 
 quantidade = int(input("Quantas palavras deseja inserir? "))
