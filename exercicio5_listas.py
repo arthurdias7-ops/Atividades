@@ -12,3 +12,4 @@ for i in range(quantidade):
 ganhador = random.choice(nomes)
 
 print("\nO ganhador do sorteio foi:", ganhador)
+
