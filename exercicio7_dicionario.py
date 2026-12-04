@@ -28,3 +28,4 @@ for chave, valor in backup.items():
 print("\nDados restantes no dicionário principal:")
 for chave, valor in principal.items():
     print(f"{chave}: {valor}")
+    
