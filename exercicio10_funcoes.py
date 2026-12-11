@@ -1,4 +1,3 @@
-
 def calcular_valor():
     preco = float(input('Informe o preço do produto: '))
     imposto_percentual = float(input('Informe a porcentagem do imposto: '))
