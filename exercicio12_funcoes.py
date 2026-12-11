@@ -1,4 +1,3 @@
-
 def verificar_pares(numeros):
     lista_pares = []
 
