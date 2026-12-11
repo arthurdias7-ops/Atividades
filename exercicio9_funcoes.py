@@ -1,4 +1,3 @@
-
 def calcula_area_circulo():
     raio = float(input("Informe o raio do círculo: "))
     area = 3.14 * (raio ** 2)
